@@ -1,0 +1,74 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.workspace.presentations",
+  "tag": "v0.20.0",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8597,
+      "sha256": "0c7e9483357cb1f529acf01af9f7226ddea7bcf63605d162d609a5c6338906d4"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 222,
+      "sha256": "f5005757e89695862d2c3da7883ce5c173ac4d32206a7fbea25131caf264c28c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2254,
+      "sha256": "35ba84fbc488c0f2055de3b6d8343b40a5feb90e90e30b99b0eec663ab3a8d76"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3888,
+      "sha256": "579bcadeeda3a01dd32480ca71ca44ebadf79778e8c891ccdd3f7660886f54f8"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 148,
+      "sha256": "826907f57dd6c29fa371e7ba34f990144c40568654262017c31a80bc195cd703"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 41864,
+      "sha256": "75a1e66de8ef3650f079fdb1c3e4d0383c5d82f305571fc164d5495ec8c4e195"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 8281,
+      "sha256": "04282dac8fa6c759d66d6bd84de5861dc21a9e35d9b43c2c2c4a88c510f607b6"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "17d025a4abb4042732c03a122bec92804b3bfe2121161ff77f37a5fa045170f9.json",
+      "bytes": 68417,
+      "sha256": "17d025a4abb4042732c03a122bec92804b3bfe2121161ff77f37a5fa045170f9"
+    },
+    {
+      "path": "tenko.workspace.presentations-0.20.0.tar.gz",
+      "bytes": 91626,
+      "sha256": "01b785fb94a09d18356931c8ca69872d897dbebd3b81873d4c4d8962479fd156"
+    }
+  ]
+}

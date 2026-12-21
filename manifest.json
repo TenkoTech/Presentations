@@ -1,0 +1,152 @@
+{
+  "id": "tenko.workspace.presentations",
+  "name": "Presentations",
+  "version": "0.20.0",
+  "description": "Arrange the slide editor, presenter view and library, and choose slide layouts.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "workspace": {
+      "widget": "view",
+      "surface": "presentations",
+      "sources": [
+        "index",
+        "documents",
+        "outline"
+      ]
+    },
+    "widgets": [
+      {
+        "id": "view",
+        "label": "Presentations",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ],
+        "size": {
+          "width": 670,
+          "height": 500
+        }
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "editor-view",
+          "type": "select",
+          "label": "Presentation editor",
+          "description": "Standard is Tenko's own layout. Compact starts the toolbar with Present, puts the text bar above the slide, shows slide titles and closes the notes. A personal copy can regroup the toolbars and arrange the rail, notes, presenter view and library.",
+          "default": "standard",
+          "options": [
+            {
+              "value": "standard",
+              "label": "Standard"
+            },
+            {
+              "value": "compact",
+              "label": "Compact"
+            }
+          ]
+        },
+        {
+          "id": "alternate-slide",
+          "type": "select",
+          "label": "Second slide layout in toolbar",
+          "default": "off",
+          "options": [
+            {
+              "value": "off",
+              "label": "Hide second layout"
+            },
+            {
+              "value": "comparison",
+              "label": "Side-by-side comparison"
+            },
+            {
+              "value": "section",
+              "label": "Section heading and subtitle"
+            },
+            {
+              "value": "content",
+              "label": "Title and bullet list"
+            },
+            {
+              "value": "blank",
+              "label": "Blank slide"
+            }
+          ]
+        },
+        {
+          "id": "new-slide",
+          "type": "select",
+          "label": "New slide layout",
+          "default": "content",
+          "options": [
+            {
+              "value": "content",
+              "label": "Title and bullet list"
+            },
+            {
+              "value": "comparison",
+              "label": "Side-by-side comparison"
+            },
+            {
+              "value": "section",
+              "label": "Section heading and subtitle"
+            },
+            {
+              "value": "blank",
+              "label": "Blank slide"
+            }
+          ]
+        },
+        {
+          "id": "new-document",
+          "type": "select",
+          "label": "New slide decks",
+          "default": "standard",
+          "options": [
+            {
+              "value": "standard",
+              "label": "Title slide only"
+            },
+            {
+              "value": "meeting",
+              "label": "Meeting agenda"
+            },
+            {
+              "value": "review",
+              "label": "Project review"
+            },
+            {
+              "value": "proposal",
+              "label": "Proposal"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "presentations",
+      "description": "Find a presentation, organize its slides and navigate the deck or presenter view.",
+      "keywords": [
+        "presentation",
+        "slide deck",
+        "slideshow",
+        "presenter view",
+        "slide sorter",
+        "slide order"
+      ],
+      "domains": [
+        "documents",
+        "vault",
+        "navigation"
+      ]
+    }
+  }
+}
