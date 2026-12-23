@@ -1,9 +1,24 @@
 {
   "id": "tenko.workspace.presentations",
   "name": "Presentations",
-  "version": "0.20.0",
+  "version": "0.20.1",
   "description": "Arrange the slide editor, presenter view and library, and choose slide layouts.",
   "runtime": "wasm",
+  "activation": {
+    "fileExtensions": [
+      ".pptx"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "document"
+    ],
+    "optional": [
+      "history",
+      "index"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
